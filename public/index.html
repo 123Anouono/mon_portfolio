@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beni Anouono - Technicien Supérieur en Électronique et Télécom</title>
+    <meta name="description" content="Portfolio de Beni Anouono, Ingénieur Réseaux Sans Fil passionné par les réseaux mobiles et les infrastructures de télécommunications.">
+    <!-- Modern Fonts: Outfit for Headings, Plus Jakarta Sans for Body -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Interactive Background Canvas -->
+    <canvas id="networkCanvas" class="network-canvas"></canvas>
+
+    <!-- Ambient Background Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Beni<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="active">À Propos</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#experience">Parcours</a></li>
+                <li><a href="#projects">Mémoire</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">Me Contacter</a>
+                <div class="hamburger"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge">
+                    <i class="fas fa-circle"></i> Disponible pour de nouveaux défis
+                </div>
+                <h1 class="name">Technicien Supérieur<br><span class="text-accent">Électronique & Télécom</span></h1>
+                <h2 class="title">Beni Anouono</h2>
+                <p class="description">
+                    Étudiant en classe préparatoire au master en télécommunications à l'ENSP. Animé par l'ambition de contribuer à des projets d'infrastructure d'envergure internationale.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Discutons <i class="fas fa-arrow-right"></i></a>
+                    <a href="https://www.linkedin.com/in/beni-anouono" target="_blank" class="btn btn-glass"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="tech-ring tech-ring-1"></div>
+                <div class="tech-ring tech-ring-2"></div>
+                <div class="tech-ring tech-ring-3"></div>
+                <div class="hero-avatar" style="overflow: hidden; padding: 0;">
+                    <img src="profile.jpg" alt="Beni Anouono" style="width: 100%; height: 100%; object-fit: cover; object-position: top center;">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About & Skills (Bento Grid) -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Découvrez</span>
+                <h2 class="section-title text-gradient">Mon Profil & Compétences</h2>
+            </div>
+            
+            <div class="bento-grid">
+                <!-- About -->
+                <div class="bento-item glass-card bento-about">
+                    <div class="bento-icon"><i class="fas fa-user-astronaut"></i></div>
+                    <h3>À Propos</h3>
+                    <p>Je recherche un environnement technique stimulant où je pourrai développer de solides compétences en ingénierie des réseaux et apporter une contribution significative aux projets de télécommunications.</p>
+                    <div class="bento-tags">
+                        <span class="tag">Analyse & Dépannage</span>
+                        <span class="tag">Apprentissage rapide</span>
+                        <span class="tag">Adaptabilité</span>
+                        <span class="tag">Organisation</span>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="bento-item glass-card bento-lang">
+                    <div class="bento-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Langues</h3>
+                    <p><strong>Français :</strong> Avancé<br><br><strong>Anglais :</strong> Intermédiaire B2<br><span style="font-size: 0.85em; color: var(--text-tertiary);">En amélioration continue</span></p>
+                </div>
+
+                <!-- Leisure -->
+                <div class="bento-item glass-card bento-leisure">
+                    <div class="bento-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Loisirs</h3>
+                    <p><strong>Veille Tech :</strong> YouTube, Podcasts<br><strong>Lecture :</strong> Performance<br><strong>Sport :</strong> Jogging en groupe</p>
+                </div>
+
+                <!-- Skills -->
+                <div class="bento-item glass-card bento-skill-1">
+                    <div class="bento-icon"><i class="fas fa-satellite-dish"></i></div>
+                    <h3>Réseaux Mobiles</h3>
+                    <p>Maîtrise des technologies sans fil : GSM, UMTS, LTE, 5G.</p>
+                </div>
+
+                <div class="bento-item glass-card bento-skill-2">
+                    <div class="bento-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Infrastructures</h3>
+                    <p>Vsat, FTTH, Liaisons faisceaux hertziens (Microwave).</p>
+                </div>
+
+                <div class="bento-item glass-card bento-skill-3">
+                    <div class="bento-icon"><i class="fas fa-server"></i></div>
+                    <h3>Protocoles Réseaux</h3>
+                    <p>STP, Etherchannel, VLAN, NAT, DHCP, DNS, EIGRP, OSPF, TCP/IP.</p>
+                </div>
+
+                <!-- Tools -->
+                <div class="bento-item glass-card bento-skill-4">
+                    <div>
+                        <h3>Équipements & Bureautique</h3>
+                        <p>Configuration de switchs et routeurs Cisco. Maîtrise avancée d'Excel, Word et PowerPoint.</p>
+                    </div>
+                    <i class="fas fa-tools" style="font-size: 3rem; color: var(--glass-border);"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Mon Parcours</span>
+                <h2 class="section-title text-gradient">Expériences & Éducation</h2>
+            </div>
+            
+            <div class="timeline-grid">
+                <!-- Experience -->
+                <div class="glass-card">
+                    <h3 style="margin-bottom: 30px; font-size: 1.5rem; color: var(--text-primary);"><i class="fas fa-briefcase text-accent"></i> Expériences Professionnelles</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Avril 2026</span>
+                            <h3>Support Informatique</h3>
+                            <h4>SEOPC</h4>
+                            <p>Installation/configuration de point d'accès internet, suite Office, messagerie pro et serveur de partage. Diagnostic et dépannage logiciels/réseaux.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Janvier - Mars 2026</span>
+                            <h3>Stagiaire</h3>
+                            <h4>Télédiffusion du Congo (TDC)</h4>
+                            <p>Assistance à l'installation d'émetteurs numériques/radio et connecteurs sur guides d'ondes. Compréhension des systèmes de transmission et distribution de signaux.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="glass-card">
+                    <h3 style="margin-bottom: 30px; font-size: 1.5rem; color: var(--text-primary);"><i class="fas fa-graduation-cap text-accent"></i> Formations & Certificats</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Octobre 2025</span>
+                            <h3>Licence Professionnelle</h3>
+                            <h4>ENSP (MARIEN NGOUABI)</h4>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Juin 2024</span>
+                            <h3>Les bases du réseau</h3>
+                            <h4>CISCO NETWORKING ACADEMY</h4>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Juillet 2023</span>
+                            <h3>Anglais</h3>
+                            <h4>NEW HEAVEN CENTER</h4>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Juin 2021</span>
+                            <h3>Baccalauréat C</h3>
+                            <h4>THOMAS SANKARA "A"</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thesis Project -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Réalisation Majeure</span>
+                <h2 class="section-title text-gradient">Soutenance de Mémoire</h2>
+            </div>
+            
+            <div class="glass-card thesis-card">
+                <h3>Processus de déploiement de mécanismes de sécurité de niveau 2 au sein du réseau d'une entreprise informatique</h3>
+                <div class="thesis-period"><i class="far fa-calendar-alt"></i> De Juillet à Octobre 2025</div>
+                
+                <ul class="thesis-list">
+                    <li>Compréhension des différentes attaques et vulnérabilités de niveau 2 au sein d'un réseau informatique, ainsi que des divers mécanismes permettant de les atténuer.</li>
+                    <li>Analyse des vulnérabilités existantes dans le réseau par des simulations d'attaques.</li>
+                    <li>Sélection des solutions appropriées pour les vulnérabilités détectées.</li>
+                    <li>Mise en œuvre de différentes solutions de déploiement à l'aide d'un outil de simulation.</li>
+                    <li>Re-simulation des attaques après la mise en œuvre des mesures de sécurité pour évaluer l'efficacité.</li>
+                    <li>Proposition d'un plan de mise en œuvre concret pour les différentes solutions sélectionnées.</li>
+                </ul>
+
+                <div class="bento-tags">
+                    <span class="tag">Sécurité Réseau</span>
+                    <span class="tag">Niveau 2 (Couche Liaison)</span>
+                    <span class="tag">Simulation</span>
+                    <span class="tag">Déploiement</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header text-center" style="text-align: center;">
+                <span class="section-subtitle">Travaillons Ensemble</span>
+                <h2 class="section-title text-gradient">Me Contacter</h2>
+                <p style="color: var(--text-secondary); max-width: 500px; margin: 20px auto 0;">N'hésitez pas à me contacter pour toute opportunité ou collaboration technique.</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div class="contact-method glass-card" style="padding: 20px;">
+                        <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <a href="https://wa.me/242055000945" target="_blank" style="text-decoration: none; color: var(--text-primary);">05 500 09 45 / 06 982 55 73</a>
+                        </div>
+                    </div>
+                    <div class="contact-method glass-card" style="padding: 20px;">
+                        <div class="icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=anouonobeni09@gmail.com" target="_blank">anouonobeni09@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-method glass-card" style="padding: 20px;">
+                        <div class="icon"><i class="fab fa-linkedin-in"></i></div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/beni-anouono" target="_blank">Beni Anouono</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <form id="contactForm" class="modern-form">
+                        <div class="input-group">
+                            <input type="text" name="name" required placeholder="Votre nom complet">
+                        </div>
+                        <div class="input-group">
+                            <input type="email" name="email" required placeholder="Votre adresse email">
+                        </div>
+                        <div class="input-group">
+                            <textarea name="message" rows="5" required placeholder="Comment puis-je vous aider ?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: var(--radius-md); padding: 16px;">
+                            <span>Envoyer le message</span> <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <p id="formStatus" style="text-align: center; margin-top: 15px; font-weight: 500;"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="logo">Beni<span class="text-accent">.</span></div>
+            <p>&copy; 2026 Beni Anouono. Tous droits réservés.</p>
+            <div style="display: flex; gap: 15px;">
+                <a href="https://www.linkedin.com/in/beni-anouono" target="_blank" style="color: var(--text-tertiary);"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=anouonobeni09@gmail.com" target="_blank" style="color: var(--text-tertiary);"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

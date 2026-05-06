@@ -734,7 +734,15 @@ h1, h2, h3, h4, h5, h6 {
     .hero .badge { margin: 0 auto 24px auto; }
     .hero .description { margin: 0 auto 40px auto; }
     .hero-buttons { justify-content: center; display: flex; gap: 15px;}
-    .hero-visual { display: none; }
+
+    /* Show photo on mobile — centered and smaller */
+    .hero-visual {
+        max-width: 250px;
+        margin: 0 auto 40px auto;
+        order: -1; /* Photo au-dessus du texte */
+    }
+    .tech-ring { display: none; }
+    .hero-avatar { width: 180px; height: 180px; margin: 0 auto; }
     
     .bento-about, .bento-lang, .bento-leisure, 
     .bento-skill-1, .bento-skill-2, .bento-skill-3, .bento-skill-4 {
